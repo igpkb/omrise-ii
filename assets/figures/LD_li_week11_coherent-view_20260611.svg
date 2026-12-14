@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1200" width="1200" height="1200">
+<rect width="1200" height="1200" fill="#FAF6ED"/>
+<rect width="1200" height="96" fill="#1E1B4B"/>
+<rect y="96" width="1200" height="6" fill="#E8920A"/>
+<text x="56" y="60" fill="#FAF6ED" font-family="'Source Sans Pro', Calibri, sans-serif" font-size="22" font-weight="600" letter-spacing="6">WEEK 11</text>
+<text x="1144" y="60" fill="#E8920A" font-family="'Source Sans Pro', Calibri, sans-serif" font-size="20" font-weight="600" letter-spacing="4" text-anchor="end">CH 4–5 · TARGET STATE</text>
+<text x="56" y="170" fill="#1E1B4B" font-family="'Source Serif Pro', Cambria, Georgia, serif" font-size="50" font-weight="700">The Coherent View</text>
+<text x="56" y="232" fill="#1E1B4B" font-family="'Source Serif Pro', Georgia, serif" font-size="34">agreement by placement, never by deletion</text>
+<text x="56" y="300" fill="#C2410C" font-family="'Source Serif Pro', Georgia, serif" font-size="23" font-style="italic">Most consensus is reached by quietly dropping inconvenient purposes. That is synthesis-by-deletion.</text>
+<!-- left: deletion -->
+<g font-family="'Source Sans Pro', Calibri, sans-serif">
+<rect x="56" y="350" width="520" height="540" fill="#FFFDF7" stroke="#EAE0CB" stroke-width="2" rx="10"/>
+<text x="316" y="400" fill="#A33B1F" font-size="23" font-weight="700" text-anchor="middle">SYNTHESIS-BY-DELETION</text>
+<g>
+<circle cx="200" cy="490" r="34" fill="#C2410C" opacity="0.85"/>
+<circle cx="320" cy="470" r="34" fill="#3730A3" opacity="0.85"/>
+<circle cx="440" cy="495" r="34" fill="#2F6B3A" opacity="0.85"/>
+<circle cx="260" cy="580" r="34" fill="#B97309" opacity="0.85"/>
+<circle cx="390" cy="585" r="34" fill="#6B5E4A" opacity="0.5"/>
+<line x1="362" y1="557" x2="418" y2="613" stroke="#A33B1F" stroke-width="6" stroke-linecap="round"/>
+<line x1="418" y1="557" x2="362" y2="613" stroke="#A33B1F" stroke-width="6" stroke-linecap="round"/>
+</g>
+<path d="M 316 650 L 316 700 M 304 685 L 316 703 L 328 685" fill="none" stroke="#6B5E4A" stroke-width="3" stroke-linecap="round"/>
+<rect x="156" y="715" width="320" height="80" fill="#F4E3DC" stroke="#A33B1F" stroke-width="2" rx="8"/>
+<text x="316" y="748" fill="#A33B1F" font-size="19" font-weight="700" text-anchor="middle">"Alignment"</text>
+<text x="316" y="776" fill="#A33B1F" font-size="16" font-style="italic" text-anchor="middle">minus whoever lost the meeting</text>
+<text x="316" y="845" fill="#6B5E4A" font-size="17" text-anchor="middle">The dropped purpose returns later —</text>
+<text x="316" y="870" fill="#6B5E4A" font-size="17" text-anchor="middle">as resistance, attrition, or sabotage.</text>
+</g>
+<!-- right: coherent view -->
+<g font-family="'Source Sans Pro', Calibri, sans-serif">
+<rect x="624" y="350" width="520" height="540" fill="#FDF3DF" stroke="#E8920A" stroke-width="2.5" rx="10"/>
+<text x="884" y="400" fill="#1E1B4B" font-size="23" font-weight="700" text-anchor="middle">COHERENT VIEW</text>
+<!-- mandala arrangement -->
+<circle cx="884" cy="590" r="150" fill="none" stroke="#E8920A" stroke-width="2.5" stroke-dasharray="5 7"/>
+<circle cx="884" cy="440" r="34" fill="#C2410C"/>
+<circle cx="1027" cy="540" r="34" fill="#3730A3"/>
+<circle cx="975" cy="710" r="34" fill="#2F6B3A"/>
+<circle cx="793" cy="710" r="34" fill="#B97309"/>
+<circle cx="741" cy="540" r="34" fill="#6B5E4A"/>
+<circle cx="884" cy="590" r="40" fill="#1E1B4B"/>
+<text x="884" y="598" fill="#E8920A" font-size="18" font-weight="700" text-anchor="middle">intent</text>
+<line x1="884" y1="474" x2="884" y2="550" stroke="#1E1B4B" stroke-width="2"/>
+<line x1="996" y1="562" x2="924" y2="585" stroke="#1E1B4B" stroke-width="2"/>
+<line x1="950" y1="685" x2="908" y2="625" stroke="#1E1B4B" stroke-width="2"/>
+<line x1="818" y1="685" x2="860" y2="625" stroke="#1E1B4B" stroke-width="2"/>
+<line x1="772" y1="562" x2="844" y2="585" stroke="#1E1B4B" stroke-width="2"/>
+<text x="884" y="805" fill="#3B3424" font-size="17" text-anchor="middle">Every aspect, perspective and purpose is</text>
+<text x="884" y="830" fill="#3B3424" font-size="17" text-anchor="middle">located in one coherent arrangement —</text>
+<text x="884" y="855" fill="#1E1B4B" font-size="17" font-weight="700" text-anchor="middle">nothing is discarded, everything is placed.</text>
+</g>
+<rect x="56" y="930" width="1088" height="110" fill="#1E1B4B" rx="8"/>
+<text x="600" y="975" fill="#FAF6ED" font-family="'Source Serif Pro', Georgia, serif" font-size="23" font-style="italic" text-anchor="middle">Declare it before analysis: "We seek a Coherent View — discarding nothing."</text>
+<text x="600" y="1010" fill="#E8920A" font-family="'Source Sans Pro', Calibri, sans-serif" font-size="18" text-anchor="middle">The a priori intention changes what people bring into the room.</text>
+<rect y="1100" width="1200" height="100" fill="#1E1B4B"/>
+<rect y="1100" width="1200" height="3" fill="#E8920A"/>
+<text x="56" y="1140" fill="#FAF6ED" font-family="'Source Serif Pro', Georgia, serif" font-size="21" font-style="italic">Understanding Integrative Intelligence — Embodied in S model</text>
+<text x="56" y="1168" fill="#FAF6ED" opacity="0.85" font-family="'Source Sans Pro', Calibri, sans-serif" font-size="15">Nandram, S. S., Bindlish, P. K., &amp; Keizer, W. A. J. (2017). Praan Uitgeverij. ISBN 978-94-91551-07-9</text>
+<text x="1144" y="1156" fill="#E8920A" font-family="'Source Sans Pro', Calibri, sans-serif" font-size="14" font-weight="700" letter-spacing="4" text-anchor="end">UII</text>
+</svg>

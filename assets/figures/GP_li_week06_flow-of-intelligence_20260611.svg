@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1200" width="1200" height="1200">
+<rect width="1200" height="1200" fill="#FAF6ED"/>
+<rect width="1200" height="96" fill="#1E1B4B"/>
+<rect y="96" width="1200" height="6" fill="#E8920A"/>
+<text x="56" y="60" fill="#FAF6ED" font-family="'Source Sans Pro', Calibri, sans-serif" font-size="22" font-weight="600" letter-spacing="6">WEEK 06</text>
+<text x="1144" y="60" fill="#E8920A" font-family="'Source Sans Pro', Calibri, sans-serif" font-size="20" font-weight="600" letter-spacing="4" text-anchor="end">CH 3 · FLOW MODEL</text>
+<text x="56" y="170" fill="#1E1B4B" font-family="'Source Serif Pro', Cambria, Georgia, serif" font-size="50" font-weight="700">Intelligence flows. Audit the flow.</text>
+<text x="56" y="240" fill="#C2410C" font-family="'Source Serif Pro', Georgia, serif" font-size="23" font-style="italic">Every activity should trace upstream to a purpose and downstream to an outcome. Orphans are waste.</text>
+<g font-family="'Source Sans Pro', Calibri, sans-serif" text-anchor="middle">
+<rect x="250" y="290" width="700" height="100" fill="#2F6B3A" rx="10"/>
+<text x="600" y="333" fill="#FAF6ED" font-size="24" font-weight="700">NATURE &amp; NATURAL SYSTEMS</text>
+<text x="600" y="365" fill="#D9EBDB" font-size="17" font-style="italic">ecosystems, bodies, communities — the original source</text>
+<path d="M 600 390 L 600 430 M 588 415 L 600 433 L 612 415" fill="none" stroke="#6B5E4A" stroke-width="3" stroke-linecap="round"/>
+<rect x="130" y="440" width="430" height="100" fill="#C2410C" rx="10"/>
+<text x="345" y="483" fill="#FAF6ED" font-size="22" font-weight="700">INTELLIGENCE IN INDIVIDUALS</text>
+<text x="345" y="515" fill="#FBE3D2" font-size="16" font-style="italic">emotional · spiritual · interpersonal…</text>
+<rect x="640" y="440" width="430" height="100" fill="#3730A3" rx="10"/>
+<text x="855" y="483" fill="#FAF6ED" font-size="22" font-weight="700">INTELLIGENCE IN SYSTEMS</text>
+<text x="855" y="515" fill="#DDDCF5" font-size="16" font-style="italic">business · artificial · market · swarm…</text>
+<path d="M 565 490 L 635 490 M 620 478 L 638 490 L 620 502 M 580 478 L 562 490 L 580 502" fill="none" stroke="#6B5E4A" stroke-width="3" stroke-linecap="round"/>
+<path d="M 600 545 L 600 585 M 588 570 L 600 588 L 612 570" fill="none" stroke="#6B5E4A" stroke-width="3" stroke-linecap="round"/>
+<rect x="250" y="595" width="700" height="100" fill="#1E1B4B" rx="10"/>
+<text x="600" y="638" fill="#FAF6ED" font-size="24" font-weight="700">DESIRED PURPOSES</text>
+<text x="600" y="670" fill="#E8920A" font-size="19" font-weight="600">understanding · discerning · taking action</text>
+<path d="M 600 695 L 600 735 M 588 720 L 600 738 L 612 720" fill="none" stroke="#6B5E4A" stroke-width="3" stroke-linecap="round"/>
+<rect x="250" y="745" width="700" height="90" fill="#FFFDF7" stroke="#1E1B4B" stroke-width="2.5" rx="10"/>
+<text x="600" y="783" fill="#1E1B4B" font-size="24" font-weight="700">DESIRED GOALS &amp; ACTIVITIES</text>
+<text x="600" y="815" fill="#6B5E4A" font-size="17" font-style="italic">where orphan activities hide</text>
+<path d="M 600 835 L 600 875 M 588 860 L 600 878 L 612 860" fill="none" stroke="#6B5E4A" stroke-width="3" stroke-linecap="round"/>
+<rect x="250" y="885" width="700" height="100" fill="#1E1B4B" rx="10"/>
+<text x="600" y="928" fill="#FAF6ED" font-size="24" font-weight="700">DESIRED OUTCOMES</text>
+<text x="600" y="960" fill="#E8920A" font-size="19" font-weight="600">creations · products · processes</text>
+</g>
+<g font-family="'Source Sans Pro', Calibri, sans-serif" font-size="16" fill="#6B5E4A">
+<text x="70" y="640" font-style="italic">every purpose</text>
+<text x="70" y="662" font-style="italic">reduces to one</text>
+<text x="70" y="684" font-style="italic">of these three</text>
+<text x="980" y="920" font-style="italic">breaks in the chain</text>
+<text x="980" y="942" font-style="italic">reveal waste —</text>
+<text x="980" y="964" font-style="italic">see Ch 6 routing</text>
+</g>
+<rect y="1100" width="1200" height="100" fill="#1E1B4B"/>
+<rect y="1100" width="1200" height="3" fill="#E8920A"/>
+<text x="56" y="1140" fill="#FAF6ED" font-family="'Source Serif Pro', Georgia, serif" font-size="21" font-style="italic">Understanding Integrative Intelligence — Embodied in S model</text>
+<text x="56" y="1168" fill="#FAF6ED" opacity="0.85" font-family="'Source Sans Pro', Calibri, sans-serif" font-size="15">Nandram, S. S., Bindlish, P. K., &amp; Keizer, W. A. J. (2017). Praan Uitgeverij. ISBN 978-94-91551-07-9</text>
+<text x="1144" y="1156" fill="#E8920A" font-family="'Source Sans Pro', Calibri, sans-serif" font-size="14" font-weight="700" letter-spacing="4" text-anchor="end">UII</text>
+</svg>

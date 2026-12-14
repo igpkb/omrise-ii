@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1200" width="1200" height="1200">
+<rect width="1200" height="1200" fill="#FAF6ED"/>
+<rect width="1200" height="96" fill="#1E1B4B"/>
+<rect y="96" width="1200" height="6" fill="#E8920A"/>
+<text x="56" y="60" fill="#FAF6ED" font-family="'Source Sans Pro', Calibri, sans-serif" font-size="22" font-weight="600" letter-spacing="6">WEEK 07</text>
+<text x="1144" y="60" fill="#E8920A" font-family="'Source Sans Pro', Calibri, sans-serif" font-size="20" font-weight="600" letter-spacing="4" text-anchor="end">CH 3 · NORTH STAR</text>
+<text x="56" y="170" fill="#1E1B4B" font-family="'Source Serif Pro', Cambria, Georgia, serif" font-size="50" font-weight="700">Aim at the second word</text>
+<text x="56" y="240" fill="#C2410C" font-family="'Source Serif Pro', Georgia, serif" font-size="23" font-style="italic">Comfort, skill, efficiency and clean are way-stations. Which side is your design optimizing for?</text>
+<g font-family="'Source Sans Pro', Calibri, sans-serif">
+<!-- row template -->
+<g>
+<rect x="56" y="300" width="200" height="120" fill="#1E1B4B" rx="8"/><text x="156" y="368" fill="#FAF6ED" font-size="22" font-weight="700" text-anchor="middle">INDIVIDUAL</text>
+<rect x="290" y="300" width="380" height="120" fill="#FFFDF7" stroke="#EAE0CB" stroke-width="2" rx="8"/>
+<text x="480" y="352" fill="#6B5E4A" font-size="24" text-anchor="middle">Comfort · Skill</text>
+<text x="480" y="392" fill="#6B5E4A" font-size="16" font-style="italic" text-anchor="middle">the conventional target</text>
+<path d="M 690 360 L 750 360 M 735 348 L 753 360 L 735 372" fill="none" stroke="#E8920A" stroke-width="4" stroke-linecap="round"/>
+<rect x="770" y="300" width="374" height="120" fill="#FDF3DF" stroke="#E8920A" stroke-width="2.5" rx="8"/>
+<text x="957" y="352" fill="#C2410C" font-size="26" font-weight="700" text-anchor="middle">Joy · Art</text>
+<text x="957" y="392" fill="#6B5E4A" font-size="16" font-style="italic" text-anchor="middle">the deeper destination</text>
+</g>
+<g>
+<rect x="56" y="450" width="200" height="120" fill="#1E1B4B" rx="8"/><text x="156" y="505" fill="#FAF6ED" font-size="21" font-weight="700" text-anchor="middle">ORGANI-</text><text x="156" y="532" fill="#FAF6ED" font-size="21" font-weight="700" text-anchor="middle">ZATION</text>
+<rect x="290" y="450" width="380" height="120" fill="#FFFDF7" stroke="#EAE0CB" stroke-width="2" rx="8"/>
+<text x="480" y="502" fill="#6B5E4A" font-size="22" text-anchor="middle">Decentralized-autonomous</text>
+<text x="480" y="542" fill="#6B5E4A" font-size="16" font-style="italic" text-anchor="middle">autonomy alone fragments</text>
+<path d="M 690 510 L 750 510 M 735 498 L 753 510 L 735 522" fill="none" stroke="#E8920A" stroke-width="4" stroke-linecap="round"/>
+<rect x="770" y="450" width="374" height="120" fill="#FDF3DF" stroke="#E8920A" stroke-width="2.5" rx="8"/>
+<text x="957" y="502" fill="#C2410C" font-size="23" font-weight="700" text-anchor="middle">Integratively self-managed</text>
+<text x="957" y="542" fill="#6B5E4A" font-size="16" font-style="italic" text-anchor="middle">autonomy + a priori coherent intent</text>
+</g>
+<g>
+<rect x="56" y="600" width="200" height="120" fill="#1E1B4B" rx="8"/><text x="156" y="668" fill="#FAF6ED" font-size="22" font-weight="700" text-anchor="middle">ECONOMY</text>
+<rect x="290" y="600" width="380" height="120" fill="#FFFDF7" stroke="#EAE0CB" stroke-width="2" rx="8"/>
+<text x="480" y="652" fill="#6B5E4A" font-size="24" text-anchor="middle">Efficiency</text>
+<text x="480" y="692" fill="#6B5E4A" font-size="16" font-style="italic" text-anchor="middle">optimized until purpose dies</text>
+<path d="M 690 660 L 750 660 M 735 648 L 753 660 L 735 672" fill="none" stroke="#E8920A" stroke-width="4" stroke-linecap="round"/>
+<rect x="770" y="600" width="374" height="120" fill="#FDF3DF" stroke="#E8920A" stroke-width="2.5" rx="8"/>
+<text x="957" y="652" fill="#C2410C" font-size="26" font-weight="700" text-anchor="middle">Effectiveness</text>
+<text x="957" y="692" fill="#6B5E4A" font-size="16" font-style="italic" text-anchor="middle">the actual purpose served</text>
+</g>
+<g>
+<rect x="56" y="750" width="200" height="120" fill="#1E1B4B" rx="8"/><text x="156" y="818" fill="#FAF6ED" font-size="22" font-weight="700" text-anchor="middle">SOCIETY</text>
+<rect x="290" y="750" width="380" height="120" fill="#FFFDF7" stroke="#EAE0CB" stroke-width="2" rx="8"/>
+<text x="480" y="802" fill="#6B5E4A" font-size="24" text-anchor="middle">Mistrust · Clean</text>
+<text x="480" y="842" fill="#6B5E4A" font-size="16" font-style="italic" text-anchor="middle">control systems assuming distrust</text>
+<path d="M 690 810 L 750 810 M 735 798 L 753 810 L 735 822" fill="none" stroke="#E8920A" stroke-width="4" stroke-linecap="round"/>
+<rect x="770" y="750" width="374" height="120" fill="#FDF3DF" stroke="#E8920A" stroke-width="2.5" rx="8"/>
+<text x="957" y="802" fill="#C2410C" font-size="26" font-weight="700" text-anchor="middle">Trust · Pure</text>
+<text x="957" y="842" fill="#6B5E4A" font-size="16" font-style="italic" text-anchor="middle">nurtured, not measured</text>
+</g>
+</g>
+<rect x="56" y="920" width="1088" height="120" fill="#1E1B4B" rx="8"/>
+<text x="600" y="970" fill="#FAF6ED" font-family="'Source Serif Pro', Georgia, serif" font-size="24" font-style="italic" text-anchor="middle">These are the Haan pairs — imagined ideal states the flow of intelligence aims past</text>
+<text x="600" y="1006" fill="#E8920A" font-family="'Source Sans Pro', Calibri, sans-serif" font-size="18" font-weight="600" text-anchor="middle">Score your current design: which side of each pair does it reward?</text>
+<rect y="1100" width="1200" height="100" fill="#1E1B4B"/>
+<rect y="1100" width="1200" height="3" fill="#E8920A"/>
+<text x="56" y="1140" fill="#FAF6ED" font-family="'Source Serif Pro', Georgia, serif" font-size="21" font-style="italic">Understanding Integrative Intelligence — Embodied in S model</text>
+<text x="56" y="1168" fill="#FAF6ED" opacity="0.85" font-family="'Source Sans Pro', Calibri, sans-serif" font-size="15">Nandram, S. S., Bindlish, P. K., &amp; Keizer, W. A. J. (2017). Praan Uitgeverij. ISBN 978-94-91551-07-9</text>
+<text x="1144" y="1156" fill="#E8920A" font-family="'Source Sans Pro', Calibri, sans-serif" font-size="14" font-weight="700" letter-spacing="4" text-anchor="end">UII</text>
+</svg>

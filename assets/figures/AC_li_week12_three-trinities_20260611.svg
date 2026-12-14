@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1200" width="1200" height="1200">
+<rect width="1200" height="1200" fill="#FAF6ED"/>
+<rect width="1200" height="96" fill="#1E1B4B"/>
+<rect y="96" width="1200" height="6" fill="#E8920A"/>
+<text x="56" y="60" fill="#FAF6ED" font-family="'Source Sans Pro', Calibri, sans-serif" font-size="22" font-weight="600" letter-spacing="6">WEEK 12</text>
+<text x="1144" y="60" fill="#E8920A" font-family="'Source Sans Pro', Calibri, sans-serif" font-size="20" font-weight="600" letter-spacing="4" text-anchor="end">CH 5 · ANALYSIS TOOL</text>
+<text x="56" y="170" fill="#1E1B4B" font-family="'Source Serif Pro', Cambria, Georgia, serif" font-size="50" font-weight="700">The three Trinities</text>
+<text x="56" y="232" fill="#1E1B4B" font-family="'Source Serif Pro', Georgia, serif" font-size="34">conventional analysis keeps only the middle term</text>
+<text x="56" y="300" fill="#C2410C" font-family="'Source Serif Pro', Georgia, serif" font-size="23" font-style="italic">Knowledge without knowers, observations without observers, actions without actors — that's how integrativeness is lost.</text>
+<g font-family="'Source Sans Pro', Calibri, sans-serif" text-anchor="middle">
+<!-- Knowledge trinity -->
+<g>
+<text x="240" y="400" fill="#1E1B4B" font-size="24" font-weight="700">KNOWLEDGE TRINITY</text>
+<polygon points="240,450 380,690 100,690" fill="none" stroke="#C2410C" stroke-width="4"/>
+<circle cx="240" cy="450" r="46" fill="#C2410C"/><text x="240" y="445" fill="#FAF6ED" font-size="17" font-weight="700">Know-</text><text x="240" y="466" fill="#FAF6ED" font-size="17" font-weight="700">able</text>
+<circle cx="100" cy="690" r="46" fill="#FFFDF7" stroke="#C2410C" stroke-width="3"/><text x="100" y="684" fill="#C2410C" font-size="15" font-weight="700">Know-</text><text x="100" y="703" fill="#C2410C" font-size="15" font-weight="700">ledge</text>
+<circle cx="380" cy="690" r="46" fill="#C2410C"/><text x="380" y="697" fill="#FAF6ED" font-size="17" font-weight="700">Knower</text>
+<text x="240" y="780" fill="#6B5E4A" font-size="16" font-style="italic">the potential · the content · the subject</text>
+</g>
+<!-- Observation trinity -->
+<g>
+<text x="600" y="400" fill="#1E1B4B" font-size="24" font-weight="700">OBSERVATION TRINITY</text>
+<polygon points="600,450 740,690 460,690" fill="none" stroke="#E8920A" stroke-width="4"/>
+<circle cx="600" cy="450" r="46" fill="#E8920A"/><text x="600" y="457" fill="#1E1B4B" font-size="17" font-weight="700">Object</text>
+<circle cx="460" cy="690" r="46" fill="#FFFDF7" stroke="#E8920A" stroke-width="3"/><text x="460" y="684" fill="#B97309" font-size="14" font-weight="700">Obser-</text><text x="460" y="703" fill="#B97309" font-size="14" font-weight="700">vation</text>
+<circle cx="740" cy="690" r="46" fill="#E8920A"/><text x="740" y="684" fill="#1E1B4B" font-size="15" font-weight="700">Obser-</text><text x="740" y="703" fill="#1E1B4B" font-size="15" font-weight="700">ver</text>
+<text x="600" y="780" fill="#6B5E4A" font-size="16" font-style="italic">no observation without an observer</text>
+</g>
+<!-- Action trinity -->
+<g>
+<text x="960" y="400" fill="#1E1B4B" font-size="24" font-weight="700">ACTION TRINITY</text>
+<polygon points="960,450 1100,690 820,690" fill="none" stroke="#3730A3" stroke-width="4"/>
+<circle cx="960" cy="450" r="46" fill="#3730A3"/><text x="960" y="445" fill="#FAF6ED" font-size="15" font-weight="700">Action-</text><text x="960" y="464" fill="#FAF6ED" font-size="15" font-weight="700">able</text>
+<circle cx="820" cy="690" r="46" fill="#FFFDF7" stroke="#3730A3" stroke-width="3"/><text x="820" y="697" fill="#3730A3" font-size="16" font-weight="700">Action</text>
+<circle cx="1100" cy="690" r="46" fill="#3730A3"/><text x="1100" y="697" fill="#FAF6ED" font-size="17" font-weight="700">Actor</text>
+<text x="960" y="780" fill="#6B5E4A" font-size="16" font-style="italic">the possible · the done · the doer</text>
+</g>
+</g>
+<rect x="56" y="840" width="1088" height="200" fill="#FFFDF7" stroke="#EAE0CB" stroke-width="2" rx="10"/>
+<text x="80" y="888" fill="#1E1B4B" font-family="'Source Sans Pro', Calibri, sans-serif" font-size="20" font-weight="700">HOW TO USE — TRINITY COMPLETION</text>
+<text x="80" y="926" fill="#3B3424" font-family="'Source Sans Pro', Calibri, sans-serif" font-size="18">When analyzing any aspect of a context, name all three corners. A KPI review that discusses</text>
+<text x="80" y="954" fill="#3B3424" font-family="'Source Sans Pro', Calibri, sans-serif" font-size="18">"the data" (knowledge) without the knowers, or "the decision" (action) without the actors,</text>
+<text x="80" y="982" fill="#3B3424" font-family="'Source Sans Pro', Calibri, sans-serif" font-size="18">has deleted the subject — restoring the subject and the potential restores integrativeness.</text>
+<rect y="1100" width="1200" height="100" fill="#1E1B4B"/>
+<rect y="1100" width="1200" height="3" fill="#E8920A"/>
+<text x="56" y="1140" fill="#FAF6ED" font-family="'Source Serif Pro', Georgia, serif" font-size="21" font-style="italic">Understanding Integrative Intelligence — Embodied in S model</text>
+<text x="56" y="1168" fill="#FAF6ED" opacity="0.85" font-family="'Source Sans Pro', Calibri, sans-serif" font-size="15">Nandram, S. S., Bindlish, P. K., &amp; Keizer, W. A. J. (2017). Praan Uitgeverij. ISBN 978-94-91551-07-9</text>
+<text x="1144" y="1156" fill="#E8920A" font-family="'Source Sans Pro', Calibri, sans-serif" font-size="14" font-weight="700" letter-spacing="4" text-anchor="end">UII</text>
+</svg>

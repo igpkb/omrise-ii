@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1200" width="1200" height="1200">
+<rect width="1200" height="1200" fill="#FAF6ED"/>
+<rect width="1200" height="96" fill="#1E1B4B"/>
+<rect y="96" width="1200" height="6" fill="#E8920A"/>
+<text x="56" y="60" fill="#FAF6ED" font-family="'Source Sans Pro', Calibri, sans-serif" font-size="22" font-weight="600" letter-spacing="6">WEEK 20</text>
+<text x="1144" y="60" fill="#E8920A" font-family="'Source Sans Pro', Calibri, sans-serif" font-size="20" font-weight="600" letter-spacing="4" text-anchor="end">CH 8 · SERIES FINALE</text>
+<text x="56" y="170" fill="#1E1B4B" font-family="'Source Serif Pro', Cambria, Georgia, serif" font-size="50" font-weight="700">Integrating Simplification</text>
+<text x="56" y="232" fill="#1E1B4B" font-family="'Source Serif Pro', Georgia, serif" font-size="34">simplify without amputating</text>
+<text x="56" y="300" fill="#C2410C" font-family="'Source Serif Pro', Georgia, serif" font-size="23" font-style="italic">Buurtzorg's organizing principle — the three-question test for every process, form and rule you keep.</text>
+<g font-family="'Source Sans Pro', Calibri, sans-serif">
+<!-- three interlocking circles -->
+<circle cx="600" cy="560" r="190" fill="#C2410C" opacity="0.14"/>
+<circle cx="455" cy="780" r="190" fill="#3730A3" opacity="0.14"/>
+<circle cx="745" cy="780" r="190" fill="#B97309" opacity="0.14"/>
+<circle cx="600" cy="560" r="190" fill="none" stroke="#C2410C" stroke-width="4"/>
+<circle cx="455" cy="780" r="190" fill="none" stroke="#3730A3" stroke-width="4"/>
+<circle cx="745" cy="780" r="190" fill="none" stroke="#B97309" stroke-width="4"/>
+<text x="600" y="460" fill="#C2410C" font-size="27" font-weight="700" text-anchor="middle">NEEDING</text>
+<text x="600" y="496" fill="#3B3424" font-size="17" text-anchor="middle">does the client / context</text>
+<text x="600" y="520" fill="#3B3424" font-size="17" text-anchor="middle">actually need it?</text>
+<text x="360" y="800" fill="#3730A3" font-size="27" font-weight="700" text-anchor="middle">RETHINKING</text>
+<text x="360" y="836" fill="#3B3424" font-size="17" text-anchor="middle">challenge inherited</text>
+<text x="360" y="860" fill="#3B3424" font-size="17" text-anchor="middle">habits and routines</text>
+<text x="845" y="800" fill="#B97309" font-size="26" font-weight="700" text-anchor="middle">COMMON-</text>
+<text x="845" y="830" fill="#B97309" font-size="26" font-weight="700" text-anchor="middle">SENSING</text>
+<text x="845" y="864" fill="#3B3424" font-size="17" text-anchor="middle">would a sensible practitioner</text>
+<text x="845" y="888" fill="#3B3424" font-size="17" text-anchor="middle">do it this way?</text>
+<circle cx="600" cy="700" r="68" fill="#1E1B4B"/>
+<text x="600" y="692" fill="#E8920A" font-size="18" font-weight="700" text-anchor="middle">KEEP IT</text>
+<text x="600" y="716" fill="#FAF6ED" font-size="14" text-anchor="middle">only if it passes</text>
+<text x="600" y="736" fill="#FAF6ED" font-size="14" text-anchor="middle">all three</text>
+</g>
+<g font-family="'Source Sans Pro', Calibri, sans-serif" font-size="17" fill="#3B3424">
+<text x="80" y="430" fill="#1E1B4B" font-size="19" font-weight="700">WHY "INTEGRATING"?</text>
+<text x="80" y="462">Cost-cutting amputates;</text>
+<text x="80" y="487">this triad simplifies while</text>
+<text x="80" y="512">keeping every purpose</text>
+<text x="80" y="537">in view — simplification</text>
+<text x="80" y="562">in service of coherence.</text>
+<text x="985" y="430" fill="#1E1B4B" font-size="19" font-weight="700">WHO DECIDES?</text>
+<text x="985" y="462">The frontline. Context-</text>
+<text x="985" y="487">holders — not head-</text>
+<text x="985" y="512">quarters — know which</text>
+<text x="985" y="537">forms are meaningless.</text>
+</g>
+<rect y="1100" width="1200" height="100" fill="#1E1B4B"/>
+<rect y="1100" width="1200" height="3" fill="#E8920A"/>
+<text x="56" y="1140" fill="#FAF6ED" font-family="'Source Serif Pro', Georgia, serif" font-size="21" font-style="italic">Understanding Integrative Intelligence — Embodied in S model</text>
+<text x="56" y="1168" fill="#FAF6ED" opacity="0.85" font-family="'Source Sans Pro', Calibri, sans-serif" font-size="15">Nandram, S. S., Bindlish, P. K., &amp; Keizer, W. A. J. (2017). Praan Uitgeverij. ISBN 978-94-91551-07-9</text>
+<text x="1144" y="1156" fill="#E8920A" font-family="'Source Sans Pro', Calibri, sans-serif" font-size="14" font-weight="700" letter-spacing="4" text-anchor="end">UII</text>
+</svg>
