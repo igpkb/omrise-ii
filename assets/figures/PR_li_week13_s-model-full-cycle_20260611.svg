@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1200" width="1200" height="1200">
+<rect width="1200" height="1200" fill="#FAF6ED"/>
+<rect width="1200" height="96" fill="#1E1B4B"/>
+<rect y="96" width="1200" height="6" fill="#E8920A"/>
+<text x="56" y="60" fill="#FAF6ED" font-family="'Source Sans Pro', Calibri, sans-serif" font-size="22" font-weight="600" letter-spacing="6">WEEK 13</text>
+<text x="1144" y="60" fill="#E8920A" font-family="'Source Sans Pro', Calibri, sans-serif" font-size="20" font-weight="600" letter-spacing="4" text-anchor="end">CH 6 · THE S-MODEL</text>
+<text x="56" y="166" fill="#1E1B4B" font-family="'Source Serif Pro', Cambria, Georgia, serif" font-size="48" font-weight="700">The S-Model — Santulan to Sukh</text>
+<text x="56" y="222" fill="#C2410C" font-family="'Source Serif Pro', Georgia, serif" font-size="22" font-style="italic">The book's embodiment sequence for a life, a venture, or a strategy cycle. Never start from outcomes.</text>
+<g font-family="'Source Sans Pro', Calibri, sans-serif">
+<!-- Station 1 -->
+<rect x="56" y="256" width="528" height="104" fill="#1E1B4B" rx="10"/>
+<text x="86" y="296" fill="#E8920A" font-size="22" font-weight="700">1 · SANTULAN <tspan fill="#FAF6ED" font-weight="400" font-style="italic" font-size="18">(balance as intention)</tspan></text>
+<text x="86" y="330" fill="#FAF6ED" font-size="17">Set the a priori intention for a Coherent View — first, in writing.</text>
+<!-- Station 2 -->
+<rect x="616" y="256" width="528" height="104" fill="#1E1B4B" rx="10"/>
+<text x="646" y="296" fill="#E8920A" font-size="22" font-weight="700">2 · SANDARBH <tspan fill="#FAF6ED" font-weight="400" font-style="italic" font-size="18">(adopted context)</tspan></text>
+<text x="646" y="330" fill="#FAF6ED" font-size="17">Consciously choose and bound the context you work in.</text>
+<!-- Station 3 -->
+<rect x="56" y="380" width="1088" height="92" fill="#FFFDF7" stroke="#1E1B4B" stroke-width="2" rx="10"/>
+<text x="86" y="418" fill="#1E1B4B" font-size="22" font-weight="700">3 · INFUSE SELF INTO EXTERNAL GOAL DIMENSIONS</text>
+<text x="86" y="450" fill="#3B3424" font-size="17">Bring the self into chosen goal dimensions — don't pursue external goals as alien objects.</text>
+<!-- Station 4 -->
+<rect x="56" y="492" width="1088" height="170" fill="#FDF3DF" stroke="#E8920A" stroke-width="2.5" rx="10"/>
+<text x="86" y="530" fill="#B97309" font-size="22" font-weight="700">4 · THE FOUR SWA- GOALS <tspan fill="#6B5E4A" font-weight="400" font-style="italic" font-size="17">(define the self-related goals)</tspan></text>
+<g text-anchor="middle" font-size="19" font-weight="700">
+<rect x="86" y="550" width="248" height="86" fill="#C2410C" rx="8"/><text x="210" y="586" fill="#FAF6ED">SWADHARM</text><text x="210" y="614" fill="#FBE3D2" font-weight="400" font-size="15">self-responsibility</text>
+<rect x="354" y="550" width="248" height="86" fill="#C2410C" rx="8"/><text x="478" y="586" fill="#FAF6ED">SWAARTH</text><text x="478" y="614" fill="#FBE3D2" font-weight="400" font-size="15">enlightened self-interest</text>
+<rect x="622" y="550" width="248" height="86" fill="#C2410C" rx="8"/><text x="746" y="586" fill="#FAF6ED">SWAVALAMBAN</text><text x="746" y="614" fill="#FBE3D2" font-weight="400" font-size="15">self-reliance</text>
+<rect x="890" y="550" width="224" height="86" fill="#C2410C" rx="8"/><text x="1002" y="586" fill="#FAF6ED">SWARAAJ</text><text x="1002" y="614" fill="#FBE3D2" font-weight="400" font-size="15">self-freedom</text>
+</g>
+<!-- Station 5 -->
+<rect x="56" y="682" width="1088" height="100" fill="#FFFDF7" stroke="#1E1B4B" stroke-width="2" rx="10"/>
+<text x="86" y="720" fill="#1E1B4B" font-size="22" font-weight="700">5 · SHAKTI + SAMARPAN <tspan fill="#6B5E4A" font-weight="400" font-style="italic" font-size="17">(embodied practice, surrendered doership)</tspan></text>
+<text x="86" y="754" fill="#3B3424" font-size="17">Energize practice through <tspan font-weight="700" fill="#C2410C">Tattva</tspan> (essence), <tspan font-weight="700" fill="#C2410C">Samkalp</tspan> (resolve) and <tspan font-weight="700" fill="#C2410C">Prem</tspan> (love) — held in Samarpan: doing without doership.</text>
+<!-- Station 6 -->
+<rect x="56" y="802" width="1088" height="100" fill="#FFFDF7" stroke="#1E1B4B" stroke-width="2" rx="10"/>
+<text x="86" y="840" fill="#1E1B4B" font-size="22" font-weight="700">6 · ORIENT TO BROADER OUTCOMES</text>
+<text x="86" y="874" fill="#3B3424" font-size="17"><tspan font-weight="700" fill="#3730A3">SAMADHAAN</tspan> resolution that dissolves problems · <tspan font-weight="700" fill="#3730A3">SRIJAN</tspan> creation · <tspan font-weight="700" fill="#3730A3">SHUBH LAABH</tspan> auspicious, all-beneficial profit</text>
+<!-- Stations 7-8 -->
+<rect x="56" y="922" width="528" height="118" fill="#1E1B4B" rx="10"/>
+<text x="86" y="962" fill="#E8920A" font-size="22" font-weight="700">7 · SANTULAN <tspan fill="#FAF6ED" font-weight="400" font-style="italic" font-size="18">(realized)</tspan></text>
+<text x="86" y="994" fill="#FAF6ED" font-size="17">Coherent balance arrives naturally — the word that</text>
+<text x="86" y="1018" fill="#FAF6ED" font-size="17">opened the cycle as intention closes it as result.</text>
+<rect x="616" y="922" width="528" height="118" fill="#1E1B4B" rx="10"/>
+<text x="646" y="962" fill="#E8920A" font-size="22" font-weight="700">8 · SUKH <tspan fill="#FAF6ED" font-weight="400" font-style="italic" font-size="18">(conscious happiness)</tspan></text>
+<text x="646" y="994" fill="#FAF6ED" font-size="17">Not comfort — conscious, sustainable happiness.</text>
+<text x="646" y="1018" fill="#FAF6ED" font-size="17">Realized, never grasped.</text>
+</g>
+<rect y="1100" width="1200" height="100" fill="#1E1B4B"/>
+<rect y="1100" width="1200" height="3" fill="#E8920A"/>
+<text x="56" y="1140" fill="#FAF6ED" font-family="'Source Serif Pro', Georgia, serif" font-size="21" font-style="italic">Understanding Integrative Intelligence — Embodied in S model</text>
+<text x="56" y="1168" fill="#FAF6ED" opacity="0.85" font-family="'Source Sans Pro', Calibri, sans-serif" font-size="15">Nandram, S. S., Bindlish, P. K., &amp; Keizer, W. A. J. (2017). Praan Uitgeverij. ISBN 978-94-91551-07-9</text>
+<text x="1144" y="1156" fill="#E8920A" font-family="'Source Sans Pro', Calibri, sans-serif" font-size="14" font-weight="700" letter-spacing="4" text-anchor="end">UII</text>
+</svg>

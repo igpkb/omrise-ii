@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1684 2384" width="1684" height="2384">
+<!-- A1 portrait (594 x 841 mm) academic poster — Understanding Integrative Intelligence -->
+<rect width="1684" height="2384" fill="#FAF6ED"/>
+<rect width="1684" height="270" fill="#1E1B4B"/>
+<rect y="270" width="1684" height="10" fill="#E8920A"/>
+<text x="80" y="105" fill="#E8920A" font-family="'Source Sans Pro', Calibri, sans-serif" font-size="28" font-weight="600" letter-spacing="8">PRAAN UITGEVERIJ · INTEGRATIVE INTELLIGENCE SERIES · BOOK 1</text>
+<text x="80" y="180" fill="#FAF6ED" font-family="'Source Serif Pro', Cambria, Georgia, serif" font-size="72" font-weight="700">Understanding Integrative Intelligence</text>
+<text x="80" y="236" fill="#FAF6ED" font-family="'Source Serif Pro', Georgia, serif" font-size="34" font-style="italic">Embodied in S model — Sharda S. Nandram · Puneet K. Bindlish · Wim A.J. Keizer (2017)</text>
+<!-- THE CLAIM -->
+<rect x="80" y="320" width="1524" height="220" fill="#1E1B4B" rx="14"/>
+<text x="120" y="390" fill="#E8920A" font-family="'Source Sans Pro', Calibri, sans-serif" font-size="26" font-weight="700" letter-spacing="4">THE CENTRAL CLAIM</text>
+<text x="120" y="445" fill="#FAF6ED" font-family="'Source Serif Pro', Georgia, serif" font-size="33" font-style="italic">Today's crises — fanaticism, fraud, bureaucratic overload, existential drift — are symptoms of one root</text>
+<text x="120" y="492" fill="#FAF6ED" font-family="'Source Serif Pro', Georgia, serif" font-size="33" font-style="italic">condition: a lack of integrativeness in our worldview. VUCA is not the enemy; our fragmented lens is.</text>
+<!-- DEFINITION -->
+<rect x="80" y="570" width="1524" height="230" fill="#FDF3DF" stroke="#E8920A" stroke-width="3" rx="14"/>
+<text x="120" y="635" fill="#B97309" font-family="'Source Sans Pro', Calibri, sans-serif" font-size="26" font-weight="700" letter-spacing="4">THE DEFINITION</text>
+<text x="120" y="692" fill="#1E1B4B" font-family="'Source Serif Pro', Georgia, serif" font-size="31" font-style="italic">"An entity's ability to apply oneself to holistically interrelate all aspects, all perspectives and all purposes</text>
+<text x="120" y="738" fill="#1E1B4B" font-family="'Source Serif Pro', Georgia, serif" font-size="31" font-style="italic">of other entities in one's adopted context, with an a priori intention to achieve a Coherent View —</text>
+<text x="120" y="784" fill="#C2410C" font-family="'Source Serif Pro', Georgia, serif" font-size="31" font-weight="700" font-style="italic">discarding nothing."</text>
+<!-- Three columns: S-Model / activity routing / 4H -->
+<g font-family="'Source Sans Pro', Calibri, sans-serif">
+<!-- S-MODEL column -->
+<rect x="80" y="840" width="488" height="900" fill="#FFFDF7" stroke="#EAE0CB" stroke-width="3" rx="14"/>
+<rect x="80" y="840" width="488" height="86" fill="#C2410C" rx="14"/><rect x="80" y="906" width="488" height="20" fill="#C2410C"/>
+<text x="324" y="896" fill="#FAF6ED" font-size="34" font-weight="700" text-anchor="middle">THE S-MODEL</text>
+<text x="324" y="966" fill="#6B5E4A" font-size="21" font-style="italic" text-anchor="middle">embodiment path for a life or venture</text>
+<g font-size="22" fill="#3B3424">
+<text x="120" y="1020"><tspan font-weight="700" fill="#C2410C">1 Sandarbh</tspan> — adopt the context</text>
+<text x="120" y="1068"><tspan font-weight="700" fill="#C2410C">2 Swa- goals</tspan> — Swadharma · Swaartha ·</text>
+<text x="150" y="1106">Swavalamban · Swaraaj</text>
+<text x="120" y="1154"><tspan font-weight="700" fill="#C2410C">3 Shakti held in Samarpan</tspan> — practice</text>
+<text x="150" y="1192">fueled by Tattva, Samkalp, Prem; doership released</text>
+<text x="120" y="1240"><tspan font-weight="700" fill="#C2410C">4 Outcomes</tspan> — Samadhaan · Srijan ·</text>
+<text x="150" y="1278">Shubh Laabh</text>
+<text x="120" y="1326"><tspan font-weight="700" fill="#C2410C">5 Santulan &amp; Sukh</tspan> — balance and conscious</text>
+<text x="150" y="1364">happiness, realized not engineered (Ch 5)</text>
+</g>
+<rect x="120" y="1480" width="408" height="220" fill="#FDF3DF" stroke="#E8920A" stroke-width="2" rx="10"/>
+<text x="140" y="1525" fill="#B97309" font-size="21" font-weight="700">DISCIPLINE</text>
+<text x="140" y="1563" fill="#3B3424" font-size="20">Never start from outcomes.</text>
+<text x="140" y="1597" fill="#3B3424" font-size="20">Intention and context first;</text>
+<text x="140" y="1631" fill="#3B3424" font-size="20">balance and happiness arrive</text>
+<text x="140" y="1665" fill="#3B3424" font-size="20">as evidence the cycle worked.</text>
+<!-- activity-routing column -->
+<rect x="598" y="840" width="488" height="900" fill="#FFFDF7" stroke="#EAE0CB" stroke-width="3" rx="14"/>
+<rect x="598" y="840" width="488" height="86" fill="#3730A3" rx="14"/><rect x="598" y="906" width="488" height="20" fill="#3730A3"/>
+<text x="842" y="896" fill="#FAF6ED" font-size="34" font-weight="700" text-anchor="middle">ROUTE EVERY ACTIVITY</text>
+<text x="842" y="966" fill="#6B5E4A" font-size="21" font-style="italic" text-anchor="middle">activity classification for organizations (Ch 6)</text>
+<g font-size="22" fill="#3B3424">
+<text x="638" y="1020"><tspan font-weight="700" fill="#3730A3">Meaningless?</tspan> serves no in-context purpose</text>
+<text x="668" y="1058">→ intentional closure (or natural death)</text>
+<text x="638" y="1108"><tspan font-weight="700" fill="#3730A3">Meaningful + mindless</tspan> — outcome exactly</text>
+<text x="668" y="1146">specifiable → bureaucracy · technology ·</text>
+<text x="668" y="1184">partial · full automation</text>
+<text x="638" y="1234"><tspan font-weight="700" fill="#3730A3">Meaningful + mindful</tspan> — not specifiable</text>
+<text x="668" y="1272">→ substantive bureaucracy (skill) or</text>
+<text x="668" y="1310"><tspan font-weight="700" fill="#C2410C">human wisdom</tspan> (skill, consciousness)</text>
+<text x="638" y="1360"><tspan font-weight="700" fill="#3730A3">Dynamic</tspan> — re-classify when context,</text>
+<text x="668" y="1398">observer or technology changes</text>
+</g>
+<rect x="638" y="1480" width="408" height="220" fill="#E4E3F6" stroke="#3730A3" stroke-width="2" rx="10"/>
+<text x="658" y="1525" fill="#3730A3" font-size="21" font-weight="700">USE FOR</text>
+<text x="658" y="1563" fill="#3B3424" font-size="20">AI-adoption triage, digital</text>
+<text x="658" y="1597" fill="#3B3424" font-size="20">transformation, bureaucracy</text>
+<text x="658" y="1631" fill="#3B3424" font-size="20">reduction — automate the</text>
+<text x="658" y="1665" fill="#3B3424" font-size="20">deterministic, humanize the rest.</text>
+<!-- 4H column -->
+<rect x="1116" y="840" width="488" height="900" fill="#FFFDF7" stroke="#EAE0CB" stroke-width="3" rx="14"/>
+<rect x="1116" y="840" width="488" height="86" fill="#B97309" rx="14"/><rect x="1116" y="906" width="488" height="20" fill="#B97309"/>
+<text x="1360" y="896" fill="#FAF6ED" font-size="34" font-weight="700" text-anchor="middle">THE 4H FRAMEWORK</text>
+<text x="1360" y="966" fill="#6B5E4A" font-size="21" font-style="italic" text-anchor="middle">from root issue to ideal state</text>
+<g font-size="22" fill="#3B3424">
+<text x="1156" y="1024"><tspan font-weight="700" fill="#B97309">H1 Heya</tspan> — the root issue</text>
+<text x="1186" y="1058" font-size="19" font-style="italic" fill="#6B5E4A">identification, not the loudest symptom</text>
+<text x="1156" y="1112"><tspan font-weight="700" fill="#B97309">H2 Heyahetu</tspan> — the root cause</text>
+<text x="1186" y="1146" font-size="19" font-style="italic" fill="#6B5E4A">in depth: which worldview produces it?</text>
+<text x="1156" y="1200"><tspan font-weight="700" fill="#B97309">H3 Haan</tspan> — the ideal state</text>
+<text x="1186" y="1234" font-size="19" font-style="italic" fill="#6B5E4A">imagination — the step everyone skips</text>
+<text x="1156" y="1288"><tspan font-weight="700" fill="#B97309">H4 Haanopaaya</tspan> — the way to attain it</text>
+<text x="1186" y="1322" font-size="19" font-style="italic" fill="#6B5E4A">execution, only after H3</text>
+<text x="1156" y="1390" fill="#A33B1F" font-weight="700">Rule: never jump H1 → H4.</text>
+<text x="1156" y="1424" fill="#A33B1F" font-style="italic" font-size="20">Solutioneering is the anti-pattern.</text>
+</g>
+<rect x="1156" y="1480" width="408" height="220" fill="#FBE3D2" stroke="#C2410C" stroke-width="2" rx="10"/>
+<text x="1176" y="1525" fill="#C2410C" font-size="21" font-weight="700">WORKED EXAMPLE</text>
+<text x="1176" y="1563" fill="#3B3424" font-size="20">Healthcare under VUCA: cost</text>
+<text x="1176" y="1597" fill="#3B3424" font-size="20">crisis → symptomatic governance</text>
+<text x="1176" y="1631" fill="#3B3424" font-size="20">→ self-managed organic systems</text>
+<text x="1176" y="1665" fill="#3B3424" font-size="20">→ intrapreneurial freedom.</text>
+</g>
+<!-- Evidence band -->
+<rect x="80" y="1780" width="1524" height="240" fill="#1E1B4B" rx="14"/>
+<text x="120" y="1845" fill="#E8920A" font-family="'Source Sans Pro', Calibri, sans-serif" font-size="26" font-weight="700" letter-spacing="4">LIVING EVIDENCE — TRUST AS CURRENCY</text>
+<text x="120" y="1900" fill="#FAF6ED" font-family="'Source Sans Pro', Calibri, sans-serif" font-size="24"><tspan font-weight="700">Buurtzorg Nederland</tspan> (Ch 8) — community healthcare reorganized around the client: self-managed nurse teams, a flat</text>
+<text x="120" y="1938" fill="#FAF6ED" font-family="'Source Sans Pro', Calibri, sans-serif" font-size="24">structure, substantive bureaucracy and technology as the adopted context — the book's worked S-Model case.</text>
+<text x="120" y="1990" fill="#FAF6ED" font-family="'Source Sans Pro', Calibri, sans-serif" font-size="24"><tspan font-weight="700">Integrating Simplification</tspan> — needing ≈ Swaartha · common-sensing ≈ Swavalamban · rethinking ≈ Swaraaj. Trust replaces procedure.</text>
+<!-- VUCA strip -->
+<rect x="80" y="2050" width="1524" height="130" fill="#FDF3DF" stroke="#E8920A" stroke-width="3" rx="14"/>
+<text x="120" y="2105" fill="#1E1B4B" font-family="'Source Serif Pro', Georgia, serif" font-size="30" font-weight="700">The VUCA reframe:</text>
+<text x="420" y="2105" fill="#3B3424" font-family="'Source Sans Pro', Calibri, sans-serif" font-size="25">the threat reading discards what doesn't fit; the integrative reading sees the same volatility as</text>
+<text x="120" y="2148" fill="#3B3424" font-family="'Source Sans Pro', Calibri, sans-serif" font-size="25">sustainable entrepreneurial opportunity (Ch 1). <tspan font-weight="700" fill="#C2410C">Fix the worldview before the strategy.</tspan></text>
+<!-- Footer -->
+<rect y="2230" width="1684" height="154" fill="#1E1B4B"/>
+<rect y="2230" width="1684" height="6" fill="#E8920A"/>
+<text x="80" y="2295" fill="#FAF6ED" font-family="'Source Serif Pro', Georgia, serif" font-size="28" font-style="italic">Nandram, S. S., Bindlish, P. K., &amp; Keizer, W. A. J. (2017). Understanding Integrative Intelligence: Embodied in S model.</text>
+<text x="80" y="2338" fill="#FAF6ED" opacity="0.9" font-family="'Source Sans Pro', Calibri, sans-serif" font-size="24">Praan Uitgeverij, Halfweg, The Netherlands · ISBN 978-94-91551-07-9 · praan.nl · Paperback on Amazon · Kindle edition available</text>
+<text x="1604" y="2320" fill="#E8920A" font-family="'Source Sans Pro', Calibri, sans-serif" font-size="26" font-weight="700" letter-spacing="6" text-anchor="end">UII</text>
+</svg>
+                                                                                                                                                                                                  

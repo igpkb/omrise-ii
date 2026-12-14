@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1200" width="1200" height="1200">
+<rect width="1200" height="1200" fill="#FAF6ED"/>
+<rect width="1200" height="96" fill="#1E1B4B"/>
+<rect y="96" width="1200" height="6" fill="#E8920A"/>
+<text x="56" y="60" fill="#FAF6ED" font-family="'Source Sans Pro', Calibri, sans-serif" font-size="22" font-weight="600" letter-spacing="6">WEEK 08</text>
+<text x="1144" y="60" fill="#E8920A" font-family="'Source Sans Pro', Calibri, sans-serif" font-size="20" font-weight="600" letter-spacing="4" text-anchor="end">CH 4 · WORLDVIEW SCHEMA</text>
+<text x="56" y="170" fill="#1E1B4B" font-family="'Source Serif Pro', Cambria, Georgia, serif" font-size="50" font-weight="700">Worldview = Perspectives × Purposes</text>
+<text x="56" y="240" fill="#C2410C" font-family="'Source Serif Pro', Georgia, serif" font-size="23" font-style="italic">Map every stakeholder in this grid before negotiating, designing, or deciding.</text>
+<!-- grid -->
+<g font-family="'Source Sans Pro', Calibri, sans-serif">
+<!-- column headers (purposes) -->
+<rect x="320" y="300" width="270" height="110" fill="#3730A3" rx="8"/>
+<text x="455" y="345" fill="#FAF6ED" font-size="21" font-weight="700" text-anchor="middle">EPISTEMOLOGICAL</text>
+<text x="455" y="378" fill="#DDDCF5" font-size="17" font-style="italic" text-anchor="middle">to understand</text>
+<rect x="600" y="300" width="270" height="110" fill="#3730A3" rx="8"/>
+<text x="735" y="345" fill="#FAF6ED" font-size="21" font-weight="700" text-anchor="middle">AXIOLOGICAL</text>
+<text x="735" y="378" fill="#DDDCF5" font-size="17" font-style="italic" text-anchor="middle">to value / judge</text>
+<rect x="880" y="300" width="270" height="110" fill="#3730A3" rx="8"/>
+<text x="1015" y="345" fill="#FAF6ED" font-size="21" font-weight="700" text-anchor="middle">PRAXEOLOGICAL</text>
+<text x="1015" y="378" fill="#DDDCF5" font-size="17" font-style="italic" text-anchor="middle">to act</text>
+<!-- row headers (perspectives) -->
+<rect x="50" y="420" width="260" height="150" fill="#C2410C" rx="8"/>
+<text x="180" y="480" fill="#FAF6ED" font-size="22" font-weight="700" text-anchor="middle">EXPLANATION</text>
+<text x="180" y="513" fill="#FBE3D2" font-size="17" font-style="italic" text-anchor="middle">what is</text>
+<rect x="50" y="580" width="260" height="150" fill="#C2410C" rx="8"/>
+<text x="180" y="640" fill="#FAF6ED" font-size="22" font-weight="700" text-anchor="middle">ETIOLOGY</text>
+<text x="180" y="673" fill="#FBE3D2" font-size="17" font-style="italic" text-anchor="middle">where it comes from</text>
+<rect x="50" y="740" width="260" height="150" fill="#C2410C" rx="8"/>
+<text x="180" y="800" fill="#FAF6ED" font-size="22" font-weight="700" text-anchor="middle">FUTUROLOGY</text>
+<text x="180" y="833" fill="#FBE3D2" font-size="17" font-style="italic" text-anchor="middle">what it leads to</text>
+<!-- cells -->
+<g fill="#FFFDF7" stroke="#EAE0CB" stroke-width="2">
+<rect x="320" y="420" width="270" height="150" rx="6"/><rect x="600" y="420" width="270" height="150" rx="6"/><rect x="880" y="420" width="270" height="150" rx="6"/>
+<rect x="320" y="580" width="270" height="150" rx="6"/><rect x="600" y="580" width="270" height="150" rx="6"/><rect x="880" y="580" width="270" height="150" rx="6"/>
+<rect x="320" y="740" width="270" height="150" rx="6"/><rect x="600" y="740" width="270" height="150" rx="6"/><rect x="880" y="740" width="270" height="150" rx="6"/>
+</g>
+<g fill="#B8A98C" font-size="17" font-style="italic" text-anchor="middle">
+<text x="455" y="502">fill per</text><text x="455" y="526">stakeholder</text>
+<text x="735" y="502">…</text><text x="1015" y="502">…</text>
+<text x="455" y="662">…</text><text x="735" y="662">…</text><text x="1015" y="662">…</text>
+<text x="455" y="822">…</text><text x="735" y="822">…</text><text x="1015" y="822">…</text>
+</g>
+</g>
+<g font-family="'Source Sans Pro', Calibri, sans-serif">
+<rect x="56" y="930" width="528" height="110" fill="#FDF3DF" stroke="#E8920A" stroke-width="2" rx="8"/>
+<text x="80" y="970" fill="#1E1B4B" font-size="19" font-weight="700">EMPTY CELL = BLIND SPOT</text>
+<text x="80" y="1002" fill="#3B3424" font-size="17">A cell you cannot fill marks what you cannot yet see.</text>
+<rect x="616" y="930" width="528" height="110" fill="#FDF3DF" stroke="#C2410C" stroke-width="2" rx="8"/>
+<text x="640" y="970" fill="#1E1B4B" font-size="19" font-weight="700">DISMISSED CELL = WORLDVIEW FALLACY</text>
+<text x="640" y="1002" fill="#3B3424" font-size="17">Discarding another's perspective or purpose erodes trust.</text>
+</g>
+<rect y="1100" width="1200" height="100" fill="#1E1B4B"/>
+<rect y="1100" width="1200" height="3" fill="#E8920A"/>
+<text x="56" y="1140" fill="#FAF6ED" font-family="'Source Serif Pro', Georgia, serif" font-size="21" font-style="italic">Understanding Integrative Intelligence — Embodied in S model</text>
+<text x="56" y="1168" fill="#FAF6ED" opacity="0.85" font-family="'Source Sans Pro', Calibri, sans-serif" font-size="15">Nandram, S. S., Bindlish, P. K., &amp; Keizer, W. A. J. (2017). Praan Uitgeverij. ISBN 978-94-91551-07-9</text>
+<text x="1144" y="1156" fill="#E8920A" font-family="'Source Sans Pro', Calibri, sans-serif" font-size="14" font-weight="700" letter-spacing="4" text-anchor="end">UII</text>
+</svg>

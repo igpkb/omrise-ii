@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1200" width="1200" height="1200">
+<rect width="1200" height="1200" fill="#FAF6ED"/>
+<rect width="1200" height="96" fill="#1E1B4B"/>
+<rect y="96" width="1200" height="6" fill="#E8920A"/>
+<text x="56" y="60" fill="#FAF6ED" font-family="'Source Sans Pro', Calibri, sans-serif" font-size="22" font-weight="600" letter-spacing="6">WEEK 17</text>
+<text x="1144" y="60" fill="#E8920A" font-family="'Source Sans Pro', Calibri, sans-serif" font-size="20" font-weight="600" letter-spacing="4" text-anchor="end">CH 6 · ACTIVITY CLASSIFICATION</text>
+<text x="56" y="170" fill="#1E1B4B" font-family="'Source Serif Pro', Cambria, Georgia, serif" font-size="50" font-weight="700">Route every activity</text>
+<text x="56" y="240" fill="#C2410C" font-family="'Source Serif Pro', Georgia, serif" font-size="23" font-style="italic">Digital-transformation triage: automate the deterministic, humanize the open-ended, close the meaningless.</text>
+<g font-family="'Source Sans Pro', Calibri, sans-serif">
+<!-- Decision 1 -->
+<rect x="370" y="280" width="460" height="86" fill="#1E1B4B" rx="10"/>
+<text x="600" y="316" fill="#FAF6ED" font-size="21" font-weight="700" text-anchor="middle">Does this activity serve any in-context</text>
+<text x="600" y="344" fill="#FAF6ED" font-size="21" font-weight="700" text-anchor="middle">entity's purpose?</text>
+<path d="M 440 366 L 290 430 M 304 428 L 286 432 L 296 416" fill="none" stroke="#A33B1F" stroke-width="3" stroke-linecap="round"/>
+<path d="M 760 366 L 910 430 M 896 428 L 914 432 L 904 416" fill="none" stroke="#2F6B3A" stroke-width="3" stroke-linecap="round"/>
+<text x="330" y="408" fill="#A33B1F" font-size="19" font-weight="700">NO</text>
+<text x="850" y="408" fill="#2F6B3A" font-size="19" font-weight="700">YES</text>
+<!-- Meaningless -->
+<rect x="80" y="440" width="420" height="190" fill="#F4E3DC" stroke="#A33B1F" stroke-width="2.5" rx="10"/>
+<text x="290" y="482" fill="#A33B1F" font-size="24" font-weight="700" text-anchor="middle">MEANINGLESS</text>
+<text x="290" y="518" fill="#3B3424" font-size="18" text-anchor="middle">serves only entities outside</text>
+<text x="290" y="543" fill="#3B3424" font-size="18" text-anchor="middle">the adopted context</text>
+<text x="290" y="582" fill="#A33B1F" font-size="18" font-weight="700" text-anchor="middle">→ intentional closure (preferred)</text>
+<text x="290" y="610" fill="#6B5E4A" font-size="17" font-style="italic" text-anchor="middle">or natural death (slow waste)</text>
+<!-- Meaningful: second decision -->
+<rect x="700" y="440" width="420" height="86" fill="#2F6B3A" rx="10"/>
+<text x="910" y="476" fill="#FAF6ED" font-size="20" font-weight="700" text-anchor="middle">MEANINGFUL — can the outcome</text>
+<text x="910" y="504" fill="#FAF6ED" font-size="20" font-weight="700" text-anchor="middle">be specified exactly?</text>
+<path d="M 800 526 L 660 600 M 674 597 L 656 603 L 668 586" fill="none" stroke="#3730A3" stroke-width="3" stroke-linecap="round"/>
+<path d="M 1020 526 L 1080 600 M 1066 594 L 1083 604 L 1078 586" fill="none" stroke="#C2410C" stroke-width="3" stroke-linecap="round"/>
+<text x="690" y="572" fill="#3730A3" font-size="19" font-weight="700">YES</text>
+<text x="1062" y="572" fill="#C2410C" font-size="19" font-weight="700">NO</text>
+<!-- Mindless -->
+<rect x="430" y="610" width="430" height="250" fill="#E4E3F6" stroke="#3730A3" stroke-width="2.5" rx="10"/>
+<text x="645" y="652" fill="#3730A3" font-size="24" font-weight="700" text-anchor="middle">MINDLESS</text>
+<text x="645" y="686" fill="#3B3424" font-size="17" text-anchor="middle">high determinism — a system guarantees</text>
+<text x="645" y="710" fill="#3B3424" font-size="17" text-anchor="middle">accuracy better than a human</text>
+<g font-size="17" font-weight="600" fill="#3730A3" text-anchor="middle">
+<rect x="455" y="730" width="180" height="46" fill="#FFFDF7" stroke="#3730A3" rx="6"/><text x="545" y="759">bureaucracy</text>
+<rect x="655" y="730" width="180" height="46" fill="#FFFDF7" stroke="#3730A3" rx="6"/><text x="745" y="759">technology</text>
+<rect x="455" y="790" width="180" height="46" fill="#FFFDF7" stroke="#3730A3" rx="6"/><text x="545" y="819">partial automation</text>
+<rect x="655" y="790" width="180" height="46" fill="#FFFDF7" stroke="#3730A3" rx="6"/><text x="745" y="819">full automation</text>
+</g>
+<!-- Mindful -->
+<rect x="890" y="610" width="290" height="250" fill="#FBE3D2" stroke="#C2410C" stroke-width="2.5" rx="10"/>
+<text x="1035" y="652" fill="#C2410C" font-size="24" font-weight="700" text-anchor="middle">MINDFUL</text>
+<text x="1035" y="686" fill="#3B3424" font-size="17" text-anchor="middle">outcome not exactly</text>
+<text x="1035" y="710" fill="#3B3424" font-size="17" text-anchor="middle">specifiable — human channel</text>
+<g font-size="16" font-weight="600" fill="#C2410C" text-anchor="middle">
+<rect x="915" y="730" width="240" height="46" fill="#FFFDF7" stroke="#C2410C" rx="6"/><text x="1035" y="753">substantive bureaucracy</text><text x="1035" y="771" font-weight="400" font-style="italic" fill="#6B5E4A" font-size="13">skill — partially defined I/O</text>
+<rect x="915" y="790" width="240" height="46" fill="#FFFDF7" stroke="#C2410C" rx="6"/><text x="1035" y="813">consciousness</text><text x="1035" y="831" font-weight="400" font-style="italic" fill="#6B5E4A" font-size="13">human wisdom &amp; spirituality</text>
+</g>
+<!-- outcomes -->
+<path d="M 645 860 L 645 905 M 633 890 L 645 908 L 657 890" fill="none" stroke="#6B5E4A" stroke-width="3" stroke-linecap="round"/>
+<path d="M 1035 860 L 1035 905 M 1023 890 L 1035 908 L 1047 890" fill="none" stroke="#6B5E4A" stroke-width="3" stroke-linecap="round"/>
+<rect x="430" y="915" width="750" height="70" fill="#1E1B4B" rx="10"/>
+<text x="805" y="958" fill="#FAF6ED" font-size="21" font-weight="700" text-anchor="middle">DESIRED OUTCOMES — creations · products · processes</text>
+<rect x="80" y="680" width="300" height="180" fill="#FFFDF7" stroke="#EAE0CB" stroke-width="2" rx="10"/>
+<text x="104" y="718" fill="#1E1B4B" font-size="18" font-weight="700">DYNAMIC, NOT STATIC</text>
+<text x="104" y="750" fill="#3B3424" font-size="16">Labels shift with context,</text>
+<text x="104" y="774" fill="#3B3424" font-size="16">observer and technology.</text>
+<text x="104" y="798" fill="#3B3424" font-size="16">Yesterday's mindful task may</text>
+<text x="104" y="822" fill="#3B3424" font-size="16">be today's mindless one.</text>
+<text x="104" y="846" fill="#C2410C" font-size="16" font-weight="700">Re-classify regularly.</text>
+</g>
+<rect y="1100" width="1200" height="100" fill="#1E1B4B"/>
+<rect y="1100" width="1200" height="3" fill="#E8920A"/>
+<text x="56" y="1140" fill="#FAF6ED" font-family="'Source Serif Pro', Georgia, serif" font-size="21" font-style="italic">Understanding Integrative Intelligence — Embodied in S model</text>
+<text x="56" y="1168" fill="#FAF6ED" opacity="0.85" font-family="'Source Sans Pro', Calibri, sans-serif" font-size="15">Nandram, S. S., Bindlish, P. K., &amp; Keizer, W. A. J. (2017). Praan Uitgeverij. ISBN 978-94-91551-07-9</text>
+<text x="1144" y="1156" fill="#E8920A" font-family="'Source Sans Pro', Calibri, sans-serif" font-size="14" font-weight="700" letter-spacing="4" text-anchor="end">UII</text>
+</svg>

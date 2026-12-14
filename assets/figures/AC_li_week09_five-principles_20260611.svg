@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1200" width="1200" height="1200">
+<rect width="1200" height="1200" fill="#FAF6ED"/>
+<rect width="1200" height="96" fill="#1E1B4B"/>
+<rect y="96" width="1200" height="6" fill="#E8920A"/>
+<text x="56" y="60" fill="#FAF6ED" font-family="'Source Sans Pro', Calibri, sans-serif" font-size="22" font-weight="600" letter-spacing="6">WEEK 09</text>
+<text x="1144" y="60" fill="#E8920A" font-family="'Source Sans Pro', Calibri, sans-serif" font-size="20" font-weight="600" letter-spacing="4" text-anchor="end">CH 4 · AUDIT</text>
+<text x="56" y="170" fill="#1E1B4B" font-family="'Source Serif Pro', Cambria, Georgia, serif" font-size="50" font-weight="700">Five principles of the integrative worldview</text>
+<text x="56" y="240" fill="#C2410C" font-family="'Source Serif Pro', Georgia, serif" font-size="23" font-style="italic">Audit any strategy against the five. The violated principle predicts the failure mode.</text>
+<g font-family="'Source Sans Pro', Calibri, sans-serif">
+<g>
+<rect x="56" y="300" width="1088" height="135" fill="#FFFDF7" stroke="#EAE0CB" stroke-width="2" rx="10"/>
+<circle cx="130" cy="367" r="36" fill="#1E1B4B"/><text x="130" y="380" fill="#E8920A" font-size="32" font-weight="700" text-anchor="middle">1</text>
+<text x="200" y="350" fill="#1E1B4B" font-size="24" font-weight="700">Many manifestations of one integral truth</text>
+<text x="200" y="388" fill="#3B3424" font-size="18">Multiple legitimate expressions of the same reality can coexist — difference is not error.</text>
+<text x="200" y="416" fill="#A33B1F" font-size="16" font-style="italic">Violated → dogmatism, fanaticism, one-best-way strategy.</text>
+</g>
+<g>
+<rect x="56" y="450" width="1088" height="135" fill="#FFFDF7" stroke="#EAE0CB" stroke-width="2" rx="10"/>
+<circle cx="130" cy="517" r="36" fill="#1E1B4B"/><text x="130" y="530" fill="#E8920A" font-size="32" font-weight="700" text-anchor="middle">2</text>
+<text x="200" y="500" fill="#1E1B4B" font-size="24" font-weight="700">Holistic self-goals</text>
+<text x="200" y="538" fill="#3B3424" font-size="18">Self-responsibility, enlightened self-interest, self-reliance, self-freedom — the four Swa- goals.</text>
+<text x="200" y="566" fill="#A33B1F" font-size="16" font-style="italic">Violated → dependence, victimhood, or naked selfishness.</text>
+</g>
+<g>
+<rect x="56" y="600" width="1088" height="135" fill="#FFFDF7" stroke="#EAE0CB" stroke-width="2" rx="10"/>
+<circle cx="130" cy="667" r="36" fill="#1E1B4B"/><text x="130" y="680" fill="#E8920A" font-size="32" font-weight="700" text-anchor="middle">3</text>
+<text x="200" y="650" fill="#1E1B4B" font-size="24" font-weight="700">Embodied knowing</text>
+<text x="200" y="688" fill="#3B3424" font-size="18">Experiential and other ways of knowing are legitimate alongside the rational.</text>
+<text x="200" y="716" fill="#A33B1F" font-size="16" font-style="italic">Violated → spreadsheet cultures blind to what practitioners already know.</text>
+</g>
+<g>
+<rect x="56" y="750" width="1088" height="135" fill="#FFFDF7" stroke="#EAE0CB" stroke-width="2" rx="10"/>
+<circle cx="130" cy="817" r="36" fill="#1E1B4B"/><text x="130" y="830" fill="#E8920A" font-size="32" font-weight="700" text-anchor="middle">4</text>
+<text x="200" y="800" fill="#1E1B4B" font-size="24" font-weight="700">Doing without doership</text>
+<text x="200" y="838" fill="#3B3424" font-size="18">Act fully while underplaying the ego of the conscious doer — embodied as Samarpan.</text>
+<text x="200" y="866" fill="#A33B1F" font-size="16" font-style="italic">Violated → hero leadership, credit wars, burnout.</text>
+</g>
+<g>
+<rect x="56" y="900" width="1088" height="135" fill="#FFFDF7" stroke="#EAE0CB" stroke-width="2" rx="10"/>
+<circle cx="130" cy="967" r="36" fill="#1E1B4B"/><text x="130" y="980" fill="#E8920A" font-size="32" font-weight="700" text-anchor="middle">5</text>
+<text x="200" y="950" fill="#1E1B4B" font-size="24" font-weight="700">Natural connectedness</text>
+<text x="200" y="988" fill="#3B3424" font-size="18">Everyone and everything is already connected; design with that, not against it.</text>
+<text x="200" y="1016" fill="#A33B1F" font-size="16" font-style="italic">Violated → silos, externalities, us-versus-them economics.</text>
+</g>
+</g>
+<rect y="1100" width="1200" height="100" fill="#1E1B4B"/>
+<rect y="1100" width="1200" height="3" fill="#E8920A"/>
+<text x="56" y="1140" fill="#FAF6ED" font-family="'Source Serif Pro', Georgia, serif" font-size="21" font-style="italic">Understanding Integrative Intelligence — Embodied in S model</text>
+<text x="56" y="1168" fill="#FAF6ED" opacity="0.85" font-family="'Source Sans Pro', Calibri, sans-serif" font-size="15">Nandram, S. S., Bindlish, P. K., &amp; Keizer, W. A. J. (2017). Praan Uitgeverij. ISBN 978-94-91551-07-9</text>
+<text x="1144" y="1156" fill="#E8920A" font-family="'Source Sans Pro', Calibri, sans-serif" font-size="14" font-weight="700" letter-spacing="4" text-anchor="end">UII</text>
+</svg>

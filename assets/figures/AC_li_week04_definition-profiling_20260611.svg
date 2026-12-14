@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1200" width="1200" height="1200">
+<rect width="1200" height="1200" fill="#FAF6ED"/>
+<rect width="1200" height="96" fill="#1E1B4B"/>
+<rect y="96" width="1200" height="6" fill="#E8920A"/>
+<text x="56" y="60" fill="#FAF6ED" font-family="'Source Sans Pro', Calibri, sans-serif" font-size="22" font-weight="600" letter-spacing="6">WEEK 04</text>
+<text x="1144" y="60" fill="#E8920A" font-family="'Source Sans Pro', Calibri, sans-serif" font-size="20" font-weight="600" letter-spacing="4" text-anchor="end">CH 2 · METHOD</text>
+<text x="56" y="170" fill="#1E1B4B" font-family="'Source Serif Pro', Cambria, Georgia, serif" font-size="50" font-weight="700">Definition Profiling</text>
+<text x="56" y="232" fill="#1E1B4B" font-family="'Source Serif Pro', Georgia, serif" font-size="34">audit a definition before you adopt it</text>
+<text x="56" y="300" fill="#C2410C" font-family="'Source Serif Pro', Georgia, serif" font-size="23" font-style="italic">Every definition is a worldview fossil — what it excludes tells you what its authors could not see.</text>
+<!-- 4 step flow -->
+<g font-family="'Source Sans Pro', Calibri, sans-serif">
+<rect x="56" y="360" width="250" height="300" fill="#FFFDF7" stroke="#EAE0CB" stroke-width="2" rx="8"/>
+<circle cx="106" cy="410" r="24" fill="#1E1B4B"/><text x="106" y="419" fill="#FAF6ED" font-size="22" font-weight="700" text-anchor="middle">1</text>
+<text x="80" y="470" fill="#1E1B4B" font-size="20" font-weight="700">COLLECT</text>
+<text x="80" y="502" fill="#3B3424" font-size="17">Gather the published</text>
+<text x="80" y="526" fill="#3B3424" font-size="17">definitions of the</text>
+<text x="80" y="550" fill="#3B3424" font-size="17">contested concept —</text>
+<text x="80" y="574" fill="#3B3424" font-size="17">intelligence, trust,</text>
+<text x="80" y="598" fill="#3B3424" font-size="17">quality, engagement.</text>
+<rect x="336" y="360" width="250" height="300" fill="#FFFDF7" stroke="#EAE0CB" stroke-width="2" rx="8"/>
+<circle cx="386" cy="410" r="24" fill="#1E1B4B"/><text x="386" y="419" fill="#FAF6ED" font-size="22" font-weight="700" text-anchor="middle">2</text>
+<text x="360" y="470" fill="#1E1B4B" font-size="20" font-weight="700">DECOMPOSE</text>
+<text x="360" y="502" fill="#3B3424" font-size="17">Split each into</text>
+<text x="360" y="526" fill="#C2410C" font-size="17" font-weight="700">Entity — who holds it</text>
+<text x="360" y="550" fill="#3B3424" font-size="17">and</text>
+<text x="360" y="574" fill="#3730A3" font-size="17" font-weight="700">Genus — what kind of</text>
+<text x="360" y="598" fill="#3730A3" font-size="17" font-weight="700">thing it is said to be.</text>
+<rect x="616" y="360" width="250" height="300" fill="#FFFDF7" stroke="#EAE0CB" stroke-width="2" rx="8"/>
+<circle cx="666" cy="410" r="24" fill="#1E1B4B"/><text x="666" y="419" fill="#FAF6ED" font-size="22" font-weight="700" text-anchor="middle">3</text>
+<text x="640" y="470" fill="#1E1B4B" font-size="20" font-weight="700">TABULATE</text>
+<text x="640" y="502" fill="#3B3424" font-size="17">Count frequencies.</text>
+<text x="640" y="526" fill="#3B3424" font-size="17">The skew is the bias:</text>
+<text x="640" y="550" fill="#3B3424" font-size="17">e.g. ~70% of intelligence</text>
+<text x="640" y="574" fill="#3B3424" font-size="17">definitions assume a</text>
+<text x="640" y="598" fill="#3B3424" font-size="17">human entity.</text>
+<rect x="896" y="360" width="250" height="300" fill="#FDF3DF" stroke="#E8920A" stroke-width="2" rx="8"/>
+<circle cx="946" cy="410" r="24" fill="#E8920A"/><text x="946" y="419" fill="#1E1B4B" font-size="22" font-weight="700" text-anchor="middle">4</text>
+<text x="920" y="470" fill="#1E1B4B" font-size="20" font-weight="700">REBUILD</text>
+<text x="920" y="502" fill="#3B3424" font-size="17">Write your own via the</text>
+<text x="920" y="526" fill="#3B3424" font-size="17">definition schema:</text>
+<text x="920" y="550" fill="#3B3424" font-size="17">genus + key elements,</text>
+<text x="920" y="574" fill="#3B3424" font-size="17">each element</text>
+<text x="920" y="598" fill="#3B3424" font-size="17">operational.</text>
+</g>
+<!-- worked example: trust -->
+<rect x="56" y="700" width="1088" height="340" fill="#FFFDF7" stroke="#EAE0CB" stroke-width="2" rx="8"/>
+<text x="80" y="745" fill="#1E1B4B" font-family="'Source Sans Pro', Calibri, sans-serif" font-size="20" font-weight="700" letter-spacing="2">WORKED EXAMPLE — TRUST (THE INTEGRATIVE DEFINITION)</text>
+<text x="80" y="790" fill="#3B3424" font-family="'Source Serif Pro', Georgia, serif" font-size="21" font-style="italic">The willingness of a trustor to be vulnerable to a trustee's actions, based on expectation,</text>
+<text x="80" y="820" fill="#3B3424" font-family="'Source Serif Pro', Georgia, serif" font-size="21" font-style="italic">regardless of the trustor's ability or power to monitor, control, enforce or evaluate.</text>
+<g font-family="'Source Sans Pro', Calibri, sans-serif" font-size="18" font-weight="700" text-anchor="middle">
+<rect x="90" y="870" width="190" height="110" fill="#1E1B4B" rx="8"/><text x="185" y="920" fill="#FAF6ED">Entity</text><text x="185" y="950" fill="#E8920A" font-weight="400" font-size="15">trustor / trustee</text>
+<rect x="300" y="870" width="190" height="110" fill="#1E1B4B" rx="8"/><text x="395" y="920" fill="#FAF6ED">Expectations</text><text x="395" y="950" fill="#E8920A" font-weight="400" font-size="15">the basis</text>
+<rect x="510" y="870" width="190" height="110" fill="#1E1B4B" rx="8"/><text x="605" y="920" fill="#FAF6ED">Willingness</text><text x="605" y="950" fill="#E8920A" font-weight="400" font-size="15">to be vulnerable</text>
+<rect x="720" y="870" width="190" height="110" fill="#1E1B4B" rx="8"/><text x="815" y="920" fill="#FAF6ED">Risk</text><text x="815" y="950" fill="#E8920A" font-weight="400" font-size="15">accepted, not denied</text>
+<rect x="930" y="870" width="190" height="110" fill="#1E1B4B" rx="8"/><text x="1025" y="912" fill="#FAF6ED">Ability to</text><text x="1025" y="936" fill="#FAF6ED">influence</text><text x="1025" y="962" fill="#E8920A" font-weight="400" font-size="15">set aside</text>
+</g>
+<rect y="1100" width="1200" height="100" fill="#1E1B4B"/>
+<rect y="1100" width="1200" height="3" fill="#E8920A"/>
+<text x="56" y="1140" fill="#FAF6ED" font-family="'Source Serif Pro', Georgia, serif" font-size="21" font-style="italic">Understanding Integrative Intelligence — Embodied in S model</text>
+<text x="56" y="1168" fill="#FAF6ED" opacity="0.85" font-family="'Source Sans Pro', Calibri, sans-serif" font-size="15">Nandram, S. S., Bindlish, P. K., &amp; Keizer, W. A. J. (2017). Praan Uitgeverij. ISBN 978-94-91551-07-9</text>
+<text x="1144" y="1156" fill="#E8920A" font-family="'Source Sans Pro', Calibri, sans-serif" font-size="14" font-weight="700" letter-spacing="4" text-anchor="end">UII</text>
+</svg>
